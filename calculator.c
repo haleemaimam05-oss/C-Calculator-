@@ -12,7 +12,7 @@ int main(){
     printf("Enter your choice\n");
     scanf("%d",&choice);
     
-    switch(choice) {   // <-- ye { missing tha
+    switch(choice) {   
         case 1:
             add=a+b;
             printf("RESULT=%d",add);
@@ -36,7 +36,7 @@ int main(){
             break;
         default:
             printf("Invalid choice");
-    }   // <-- ye } bhi missing tha
+    }   
     
     return 0;
 }
